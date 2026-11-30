@@ -57,13 +57,6 @@ def decorate(svg: str, mode: str) -> str:
     <g id="sakura-frame" pointer-events="none">
       <rect x="-14" y="-30" width="876" height="188" rx="17"
             fill="url(#sakura-paper)" stroke="{t['outline']}" stroke-width="1"/>
-      <text x="15" y="-11" font-family="Arial, sans-serif"
-            font-weight="600" font-size="11" letter-spacing="1.9"
-            fill="{t['title']}">SAKURA / CODE GARDEN</text>
-      <text x="824" y="-11" text-anchor="end" font-family="Arial, sans-serif"
-            font-size="9.5" letter-spacing="0.7" fill="{t['subtle']}">every commit is a little bloom</text>
-      <text x="825" y="128" text-anchor="end" font-family="Arial, sans-serif"
-            font-size="9.5" letter-spacing="1.1" fill="{t['subtle']}">GROWING ONE DAY AT A TIME</text>
       {blossom(835, -13, 0.8, t['petal'], t['center'])}
       {blossom(29, 126, 0.6, t['petal'], t['center'])}
       <circle cx="19" cy="119" r="1.6" fill="{t['accent']}" opacity="0.62"/>
