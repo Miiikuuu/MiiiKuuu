@@ -13,12 +13,12 @@ import xml.etree.ElementTree as ET
 THEMES = {
     "light": {
         "top": "#FFFCFE", "bottom": "#FFF1F8", "outline": "#EBC7DA",
-        "title": "#875773", "subtle": "#A884A0", "petal": "#EBA0C4",
+        "petal": "#EBA0C4",
         "accent": "#D77FAC", "center": "#FFDAB3",
     },
     "dark": {
         "top": "#191725", "bottom": "#302339", "outline": "#6C4D6B",
-        "title": "#F3CCDF", "subtle": "#C49AB9", "petal": "#D582B4",
+        "petal": "#D582B4",
         "accent": "#EAA3CD", "center": "#FFE0B4",
     },
 }
