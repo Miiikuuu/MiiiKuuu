@@ -13,12 +13,12 @@ import xml.etree.ElementTree as ET
 THEMES = {
     "light": {
         "top": "#FFFCFE", "bottom": "#FFF1F8", "outline": "#EBC7DA",
-        "title": "#875773", "subtle": "#A884A0", "petal": "#EBA0C4",
+        "petal": "#EBA0C4",
         "accent": "#D77FAC", "center": "#FFDAB3",
     },
     "dark": {
         "top": "#191725", "bottom": "#302339", "outline": "#6C4D6B",
-        "title": "#F3CCDF", "subtle": "#C49AB9", "petal": "#D582B4",
+        "petal": "#D582B4",
         "accent": "#EAA3CD", "center": "#FFE0B4",
     },
 }
@@ -57,13 +57,6 @@ def decorate(svg: str, mode: str) -> str:
     <g id="sakura-frame" pointer-events="none">
       <rect x="-14" y="-30" width="876" height="188" rx="17"
             fill="url(#sakura-paper)" stroke="{t['outline']}" stroke-width="1"/>
-      <text x="15" y="-11" font-family="Arial, sans-serif"
-            font-weight="600" font-size="11" letter-spacing="1.9"
-            fill="{t['title']}">SAKURA / CODE GARDEN</text>
-      <text x="824" y="-11" text-anchor="end" font-family="Arial, sans-serif"
-            font-size="9.5" letter-spacing="0.7" fill="{t['subtle']}">every commit is a little bloom</text>
-      <text x="825" y="128" text-anchor="end" font-family="Arial, sans-serif"
-            font-size="9.5" letter-spacing="1.1" fill="{t['subtle']}">GROWING ONE DAY AT A TIME</text>
       {blossom(835, -13, 0.8, t['petal'], t['center'])}
       {blossom(29, 126, 0.6, t['petal'], t['center'])}
       <circle cx="19" cy="119" r="1.6" fill="{t['accent']}" opacity="0.62"/>
