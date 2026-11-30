@@ -3,7 +3,7 @@ name: Sakura contribution snake
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/snake.yml', '.github/scripts/style_sakura_snake.py']
+    paths: ['.github/workflows/snake.yml']
   schedule:
     - cron: '17 3 * * *'
   workflow_dispatch:
@@ -24,14 +24,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#D95B9D&color_dots=#F9F2F7,#FACDDE,#F3AAC9,#DE80B1,#9C4C8F
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#FFB4DA&color_dots=#292536,#533A59,#885B84,#BE79A8,#F4A6CD
-
-      - name: Add Sakura frames to the animated SVGs
-        run: |
-          python3 .github/scripts/style_sakura_snake.py \
-            dist/github-contribution-grid-snake.svg \
-            dist/github-contribution-grid-snake-dark.svg
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#956672&color_dots=#F2F2F2,#E1D6DE,#D6BECA,#C09CA9,#956672
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#C09CA9&color_dots=#1F1D22,#493742,#72545F,#997682,#C09CA9
 
       - name: Publish the SVGs to the output branch
         shell: bash
