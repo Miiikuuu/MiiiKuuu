@@ -24,8 +24,14 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#D45B91&color_dots=#FBEAF1,#F6C9D9,#EE9DBB,#DB6D9D,#AB3A74
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#FF9EC5&color_dots=#302331,#5C344F,#884266,#B65082,#E479A5
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#D95B9D&color_dots=#F9F2F7,#FACDDE,#F3AAC9,#DE80B1,#9C4C8F
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#FFB4DA&color_dots=#292536,#533A59,#885B84,#BE79A8,#F4A6CD
+
+      - name: Add Sakura frames to the animated SVGs
+        run: |
+          python3 .github/scripts/style_sakura_snake.py \
+            dist/github-contribution-grid-snake.svg \
+            dist/github-contribution-grid-snake-dark.svg
 
       - name: Publish the SVGs to the output branch
         shell: bash
