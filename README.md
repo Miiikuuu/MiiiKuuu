@@ -7,24 +7,11 @@
 
 ## Open-source contributions
 
-Selected pull requests merged into upstream projects:
+A few changes merged into upstream projects, focused on CUDA build tooling and AI infrastructure recipes:
 
-- **Kokkos:** [Recognize CUDA split-compilation flags in `nvcc_wrapper`](https://github.com/kokkos/kokkos/pull/9786)
-- **vLLM Recipes:** [Ascend 310P3 hardware profile](https://github.com/vllm-project/recipes/pull/1103) · [Ascend 910B3 / 910B4 single-NPU profiles](https://github.com/vllm-project/recipes/pull/1267)
-- **vLLM Ascend Recipes:** [Bilingual PaddleOCR-VL recipes](https://github.com/vllm-ascend/vllm-ascend-recipes/pull/101)
-
-
-<!--
-**Miiikuuu/MiiiKuuu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Upstream | Merged contribution |
+| --- | --- |
+| **Kokkos** | [`nvcc_wrapper` split-compilation flags](https://github.com/kokkos/kokkos/pull/9786) |
+| **vLLM Recipes** | [Ascend 310P3 hardware profile](https://github.com/vllm-project/recipes/pull/1103) |
+| **vLLM Recipes** | [Ascend 910B3 / 910B4 single-NPU profiles](https://github.com/vllm-project/recipes/pull/1267) |
+| **vLLM Ascend Recipes** | [PaddleOCR-VL recipes for A2 and 310P](https://github.com/vllm-ascend/vllm-ascend-recipes/pull/101) |
