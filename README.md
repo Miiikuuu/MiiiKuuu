@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+![currently: in search of lost cycles](./assets/lost-cycles.svg)
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Miiikuuu/MiiiKuuu/output/github-contribution-grid-snake-dark.svg">
   <img src="https://raw.githubusercontent.com/Miiikuuu/MiiiKuuu/output/github-contribution-grid-snake.svg" alt="Sakura snake animation of my GitHub contributions" width="100%">
