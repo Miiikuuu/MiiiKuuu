@@ -1,6 +1,6 @@
 <img align="right" src="./assets/kalton-duo.webp" width="80" height="80" alt="Kalton spins solo, then a second Kalton joins in" />
 
-### Oh, you're here.
+### <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Miiikuuu/MiiiKuuu/main/assets/greeting-dark.svg"><img src="./assets/greeting.svg" width="192" height="30" alt="Oh, you're here."></picture>
 
 ![currently: in search of lost cycles](./assets/lost-cycles.svg)
 
