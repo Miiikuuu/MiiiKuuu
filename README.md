@@ -1,4 +1,4 @@
-<img align="right" src="./assets/kalton.webp" width="80" height="80" alt="Kalton spinning" />
+<img align="right" src="./assets/kalton-duo.webp" width="80" height="80" alt="Kalton spins solo, then a second Kalton joins in" />
 
 ### Hi there 👋
 
