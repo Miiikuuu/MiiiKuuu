@@ -1,6 +1,6 @@
 <img align="right" src="./assets/kalton.gif" width="80" height="80" alt="Kalton spinning" />
 
-## Hi there 👋
+### Hi there 👋
 
 ![currently: in search of lost cycles](./assets/lost-cycles.svg)
 
