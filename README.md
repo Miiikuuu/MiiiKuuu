@@ -4,6 +4,9 @@
 
 ![currently: in search of lost cycles](./assets/lost-cycles.svg)
 
+I work on AI infrastructure and high-performance computing across GPUs and NPUs.  
+Lately, I’ve been tuning kernels and exploring how to schedule inference workloads and manage the KV cache.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Miiikuuu/MiiiKuuu/output/github-contribution-grid-snake-dark.svg">
   <img src="https://raw.githubusercontent.com/Miiikuuu/MiiiKuuu/output/github-contribution-grid-snake.svg" alt="Sakura snake animation of my GitHub contributions" width="100%">
