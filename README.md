@@ -14,7 +14,7 @@ Lately, I’ve been tuning kernels and exploring how to schedule inference workl
 
 ## Open-source contributions
 
-A few changes merged into upstream projects, focused on CUDA build tooling and AI infrastructure recipes:
+A few changes merged into upstream projects, focused on CUDA build tooling, inference recipes, and accelerator kernel reliability:
 
 | Upstream | Merged contribution |
 | --- | --- |
@@ -22,3 +22,8 @@ A few changes merged into upstream projects, focused on CUDA build tooling and A
 | **vLLM Recipes** | [Ascend 310P3 hardware profile](https://github.com/vllm-project/recipes/pull/1103) |
 | **vLLM Recipes** | [Ascend 910B3 / 910B4 single-NPU profiles](https://github.com/vllm-project/recipes/pull/1267) |
 | **vLLM Ascend Recipes** | [PaddleOCR-VL recipes for A2 and 310P](https://github.com/vllm-ascend/vllm-ascend-recipes/pull/101) |
+| **vLLM Recipes** | [Hardware-aware recipe selection and API consistency](https://github.com/vllm-project/recipes/pull/1268) |
+| **vLLM** | [PaddleOCR-VL shared recipe and owner overlay integration](https://github.com/vllm-project/vllm/pull/65894) |
+| **vLLM Ascend** | [PaddleOCR-VL single-NPU Ascend recipe](https://github.com/vllm-project/vllm-ascend/pull/21195) |
+| **Flash Linear Attention** | [Ascend A2 backward DV workspace alignment fix](https://github.com/fla-org/flash-linear-attention/pull/2328) |
+| **Flash Linear Attention** | [Ascend KDA gate-gradient precision fix](https://github.com/fla-org/flash-linear-attention/pull/2333) |
